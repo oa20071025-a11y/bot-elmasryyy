@@ -1,0 +1,22 @@
+{
+  "groups": {
+    "120363XXXXXXXXXX@g.us": {
+      "welcomeEnabled": true,
+      "linksProtection": false,
+      "swearProtection": false,
+      "isMuted": false,
+      "customBlacklist": [],
+      "activeDeal": null
+    }
+  },
+  "trustList": [
+    {
+      "number": "201XXXXXXXXX",
+      "addedBy": "admin",
+      "addedAt": "2024-01-01T00:00:00.000Z",
+      "note": "مثال على عضو موثوق"
+    }
+  ],
+  "scamList": [],
+  "blacklist": []
+}
